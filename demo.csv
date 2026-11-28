@@ -1,0 +1,3 @@
+algorithm,fen,budget,budget_unit,seed,move,score,score_unit,work,work_unit,seconds,immediate_mate
+Minimax,7k/5Q2/6K1/8/8/8/8/8 w - - 0 1,3,plies,,Qf8#,100000,white_centipawns_or_terminal,345,nodes,0.005902,True
+MCTS,7k/5Q2/6K1/8/8/8/8/8 w - - 0 1,300,simulations,0,Qf8#,1.0,mean_root_reward,300,simulations,0.06448,True
