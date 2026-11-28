@@ -151,7 +151,29 @@ This experience allowed me to combine my interests in mathematics, artificial in
 - Data visualization
 - LaTeX
 
-## 9. Conclusions and Future Research
+## 9. Research Methodology
+
+The following diagram illustrates the experimental framework used to compare Minimax and Monte Carlo Tree Search in our collaborative MURL research.
+
+```mermaid
+flowchart TD
+    A["Chess Benchmark<br/>20 Mate-in-Three Puzzles"] --> B["Minimax<br/>3 and 5 Plies"]
+    A --> C["Monte Carlo Tree Search<br/>1,000 Simulations"]
+    B --> D["Experimental Results"]
+    C --> D
+    D --> E["RQ1: Search Runtime"]
+    D --> F["RQ2: First-Move Accuracy"]
+    D --> G["RQ3: Search Error Analysis"]
+    E --> H["Comparative Analysis and Conclusions"]
+    F --> H
+    G --> H
+    classDef default fill:#e8f1fc,stroke:#3264a8,color:#172b4d
+    classDef result fill:#dcfce7,stroke:#15803d,color:#14532d
+    class H result
+```
+
+
+## 10. Conclusions and Future Research
 
 Our findings demonstrate that algorithm performance depends heavily on search depth, branching factor, evaluation functions, and computational budgets.
 
@@ -167,12 +189,31 @@ Potential future research directions include:
 - Investigating reinforcement learning and self-play.
 - Expanding the experimental dataset.
 
-## 10. Research Team
+## 11. Running the Search Algorithms
 
-This research was conducted collaboratively through UIC's Mathematics Undergraduate Research Laboratory.
+The Python implementations in this repository are AI-assisted educational implementations developed separately from the original research benchmarks.
 
+### Installation
 
-## 11 Research Poster
+```bash
+pip install -r requirements.txt
+```
+
+### Run the benchmark
+
+```bash
+python benchmark.py --depth 3 --simulations 300
+```
+
+### Run unit tests
+
+```bash
+python -m unittest test_search -v
+```
+
+The benchmark compares selected moves, execution time, and search statistics, saving the results to `results/demo.csv`.
+
+## 12. Research Poster
 
 Our collaborative Fall 2026 MURL research poster summarizes
 the experimental methodology, results, and conclusions.
@@ -181,4 +222,15 @@ the experimental methodology, results, and conclusions.
 
 ---
 
-This repository serves as a personal research portfolio documenting my contributions to the collaborative Fall 2026 MURL chess research project. Experimental results are attributed to their respective researchers.
+## Research Team & Acknowledgments
+
+This research was conducted collaboratively through the Mathematics Undergraduate Research Laboratory (MURL) at the University of Illinois Chicago during Fall 2026.
+
+Special thanks to my fellow researchers and faculty mentors for their contributions to algorithm development, experimental benchmarking, mathematical analysis, and research documentation.
+
+### 13. Related Research
+
+- [MURL Chess Research — Akbar Aman's Repository](https://github.com/ak23bar/murl-chess): Algorithm implementations, experimental benchmarks, and research documentation.
+- [UIC Mathematics Undergraduate Research Laboratory](https://murl.uic.edu/): Undergraduate research program.
+
+This repository documents my individual contributions and includes separate educational implementations of the algorithms studied in our collaborative research.
