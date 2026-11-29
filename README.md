@@ -234,3 +234,11 @@ Special thanks to my fellow researchers and faculty mentors for their contributi
 - [UIC Mathematics Undergraduate Research Laboratory](https://murl.uic.edu/): Undergraduate research program.
 
 This repository documents my individual contributions and includes separate educational implementations of the algorithms studied in our collaborative research.
+
+## 🎥 Project Demonstration
+
+This video demonstrates the Minimax and Monte Carlo Tree
+Search algorithms in action, including benchmark execution,
+move selection, and runtime comparisons.
+
+[▶️ Watch the Video Demonstration](https://drive.google.com/file/d/1sEYoreMS5RyvtTRC8VQ-HlpOFRvY0J7t/view?usp=drive_link)
